@@ -6,13 +6,15 @@ The loop: **measure a real workload, identify the limiting step, remove unnecess
 
 ## Install for Codex
 
-Clone this repository into your skills directory:
+Clone this repository into your [user skills directory](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills):
 
 ```sh
-skills_dir="${CODEX_HOME:-$HOME/.codex}/skills"
+skills_dir="$HOME/.agents/skills"
 mkdir -p "$skills_dir"
 git clone https://github.com/atsokolas/elegant-performance.git "$skills_dir/elegant-performance"
 ```
+
+For one repository only, use `.agents/skills` at that repository's root instead. If you already have the skill installed, keep one copy to avoid duplicate entries.
 
 Then invoke it as `$elegant-performance`. For example:
 
